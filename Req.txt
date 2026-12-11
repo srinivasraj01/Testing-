@@ -1,0 +1,13 @@
+
+ID, Name, Age, Course, City, Marks
+101, Rahul, 22, DevOps, Hyderabad, 85
+102, Suresh, 24, AWS, Bangalore, 90
+103, Kiran, 23, Linux, Chennai, 78
+104, Ramesh, 25, Java, Hyderabad, 88
+105, Arjun, 21, Python, Mumbai, 92
+106, Mahesh, 26, DevOps, Pune, 81
+107, Naveen, 23, AWS, Delhi, 95
+108, Ajay, 22, Linux, Hyderabad, 75
+109, Varun, 24, Java, Bangalore, 89
+110, Praveen, 25, Python, Chennai, 84
+
