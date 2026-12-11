@@ -90,3 +90,7 @@ and work on real-time industry projects.
 
 **Thank you for visiting my repository!**
 
+git status
+git add README.md
+git commit -m "Updated README file"
+git push origin main
